@@ -2741,8 +2741,10 @@ function cfMeet(naam, extra) {
 }
 function cfPixel(naam, extra) { if (window.fbq) { try { fbq('track', naam, extra || {}); } catch (e) {} } }
 function cfStuur(lading) {
-  if (location.protocol === 'file:' || !LEAD_ENDPOINT) {
-    try { console.warn('Lokale voorvertoning, lead niet verstuurd:', lading); } catch (e) {}
+  /* Alleen op connectfit.nl bestaat /api/lead. Elders (GitHub Pages, lokaal) is het een voorvertoning:
+     niets versturen, wel doorgaan naar Gelukt. */
+  if (location.protocol === 'file:' || !LEAD_ENDPOINT || !/(^|\.)connectfit\.nl$/.test(location.hostname)) {
+    try { console.warn('Voorvertoning, lead niet verstuurd:', lading); } catch (e) {}
     return Promise.resolve({ ok: true, lokaal: true });
   }
   return fetch(LEAD_ENDPOINT, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(lading) })
@@ -3006,7 +3008,7 @@ document.addEventListener('focusin', function (e) { if (e.target.closest && e.ta
         fout.classList.add('on'); cfMeet('lead_bezorgfout'); return;
       }
       S.verstuurd = true; S.naam = lead.naam.split(/\s+/)[0];
-      cfLeadEvent(FUNNEL, lead.naam, lead.email, lead.telefoon, A.locatie || 'onbekend');
+      if (!uit.lokaal) cfLeadEvent(FUNNEL, lead.naam, lead.email, lead.telefoon, A.locatie || 'onbekend');
       form.reset();
       goTo('Gelukt');
     });
