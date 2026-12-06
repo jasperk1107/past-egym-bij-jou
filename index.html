@@ -2214,6 +2214,12 @@ h1,h2,h3,h4{text-wrap:balance}
 .q-vrij textarea{display:block;width:100%;box-sizing:border-box;min-height:96px;resize:vertical;padding:14px 16px;border:1.5px solid var(--line);border-radius:16px;background:#fff;font:inherit;font-size:16px;line-height:1.45;color:var(--ink)}
 .q-vrij textarea:focus{outline:none;border-color:var(--sand);box-shadow:inset 0 0 0 1px var(--sand)}
 .q-vrij textarea::placeholder{color:var(--muted);opacity:.8}
+
+/* uitslag: 10 dagen gratis springt eruit */
+.book .res-dur{background:#E8192C!important;color:#fff!important;font-size:16px!important;font-weight:800!important;padding:11px 20px!important;gap:10px!important;box-shadow:0 10px 24px -12px rgba(232,25,44,.65)}
+.book .res-dur svg{width:20px!important;height:20px!important;color:#fff}
+.book .res-dur svg *{stroke:#fff!important}
+.book h2 .hl{font-style:normal;color:#E8192C}
 </style>
 </head>
 <body>
@@ -2663,8 +2669,8 @@ h1,h2,h3,h4{text-wrap:balance}
         <div class="res">
           <div class="res-card" id="resCard"></div>
           <div class="book" id="boek">
-            <span class="res-dur"><svg class="lic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="22"></circle><path d="M32 18v14l9.5 6"></path><path d="M32 6.5v3M32 54.5v3M6.5 32h3M54.5 32h3"></path><circle class="z" cx="32" cy="32" r="27"></circle></svg>Geen contract, 100% gratis</span>
-            <h2 id="nextH">Wij willen je 10 dagen gratis ConnectFit laten uitproberen</h2>
+            <span class="res-dur"><svg class="lic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="22"></circle><path d="M32 18v14l9.5 6"></path><path d="M32 6.5v3M32 54.5v3M6.5 32h3M54.5 32h3"></path><circle class="z" cx="32" cy="32" r="27"></circle></svg>10 dagen gratis trainen</span>
+            <h2 id="nextH">Wij willen je <em class="hl">10 dagen gratis</em> ConnectFit laten uitproberen</h2>
             <p class="book-sub">Geen contract. 100% gratis en vrijblijvend.</p>
             <ul class="next-list">
               <li><svg viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>10 dagen gratis EGYM, cardio en fitness</span></li>
@@ -2871,7 +2877,7 @@ function onPage(sec, van) {
   if (n === 'Check') runCheck(sec);
   if (n === 'Uitslag') {
     $('#resCard').innerHTML = resHTML(); var l = locatie(), bekend = A.locatie && A.locatie !== 'onbekend';
-    $('#nextH').textContent = 'Wij willen je 10 dagen gratis ConnectFit ' + (bekend ? l.naam + ' ' : '') + 'laten uitproberen';
+    $('#nextH').innerHTML = 'Wij willen je <em class="hl">10 dagen gratis</em> ConnectFit ' + (bekend ? esc(l.naam) + ' ' : '') + 'laten uitproberen';
     var wanneer = { vroeg: 'vroeg in de ochtend', overdag: 'overdag', avond: '\'s avonds' }[A.moment];
     $('#boekWhy').textContent = (wanneer ? 'Je traint het liefst ' + wanneer + ', dus daar plannen we je eerste training. ' : '') + 'We nemen contact met je op tussen 8:00 en 12:00 of tussen 17:30 en 20:30.';
     $('#boekSchaarste').textContent = 'Per locatie laten we een beperkt aantal mensen per week starten, zodat je Fit-Coach de tijd voor je heeft.' + (bekend ? '' : ' Welke locatie het wordt, kiezen we samen.');
