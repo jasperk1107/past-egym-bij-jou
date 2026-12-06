@@ -2200,6 +2200,20 @@ h1,h2,h3,h4{text-wrap:balance}
 .hero .hero-kicker{display:inline-flex!important;background:var(--cta)!important;color:#fff!important;font-weight:800!important;letter-spacing:-.005em;box-shadow:0 10px 24px -10px rgba(232,25,44,.6)}
 .hero .hero-kicker::before{background:#fff!important}
 @media (max-width:600px){ .hero .hero-kicker{font-size:14px!important;padding:9px 16px!important;margin-bottom:16px!important} }
+
+/* reviewkaart laadscherm: Google-logo en sterren */
+.chk-quote .cq-top{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.chk-quote .cq-g{width:22px;height:22px;flex:none}
+.chk-quote .cq-stars{display:flex;gap:2px;color:#FBBC05}
+.chk-quote .cq-stars svg{width:18px;height:18px}
+@media (max-width:1100px){ .chk-quote .cq-top{justify-content:center} }
+/* klachtenvraag: vrij invoerveld */
+.q-vrij{display:block;margin-top:18px}
+.q-vrij-l{display:block;font-weight:700;font-size:16px;color:var(--ink);margin-bottom:8px}
+.q-vrij-l small{font-weight:500;color:var(--muted);font-size:14px}
+.q-vrij textarea{display:block;width:100%;box-sizing:border-box;min-height:96px;resize:vertical;padding:14px 16px;border:1.5px solid var(--line);border-radius:16px;background:#fff;font:inherit;font-size:16px;line-height:1.45;color:var(--ink)}
+.q-vrij textarea:focus{outline:none;border-color:var(--sand);box-shadow:inset 0 0 0 1px var(--sand)}
+.q-vrij textarea::placeholder{color:var(--muted);opacity:.8}
 </style>
 </head>
 <body>
@@ -2573,6 +2587,7 @@ h1,h2,h3,h4{text-wrap:balance}
         <h1>Heb je last van je rug, knie of schouder?</h1>
         <p class="q-sub">Dan houdt je Fit-Coach daar rekening mee bij het instellen van je toestellen.</p>
         <div class="opts"><button class="opt" type="button" data-v="nee"><span class="opt-ic"><svg class="lic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="22"/><path d="m22 33 7 7 14-15"/></svg></span><span class="opt-t"><span data-t="">Nee, nergens last van</span></span><span class="opt-ck"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button><button class="opt" type="button" data-v="rug"><span class="opt-ic"><svg class="lic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 4v56"/><rect x="24" y="7" width="16" height="7" rx="3"/><rect x="23" y="18" width="18" height="7" rx="3"/><rect x="22" y="29" width="20" height="7" rx="3"/><rect x="23" y="40" width="18" height="7" rx="3"/><rect x="24" y="51" width="16" height="7" rx="3"/><path class="z" d="M13 12c-5 13-5 27 0 40M51 12c5 13 5 27 0 40"/></svg></span><span class="opt-t"><span data-t="">Mijn rug</span></span><span class="opt-ck"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button><button class="opt" type="button" data-v="knie_heup"><span class="opt-ic"><svg class="lic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6v20c0 5 3 8 8 8s8 3 8 8v16"/><ellipse cx="33" cy="33" rx="6" ry="5"/><path class="z" d="M16 22c-4 8-4 18 2 24"/></svg></span><span class="opt-t"><span data-t="">Mijn knie of heup</span></span><span class="opt-ck"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button><button class="opt" type="button" data-v="schouder_nek"><span class="opt-ic"><svg class="lic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="14" r="7"/><path d="M14 58V40c0-8 7-14 18-14s18 6 18 14v18"/><circle class="z" cx="18" cy="34" r="7"/></svg></span><span class="opt-t"><span data-t="">Mijn schouder of nek</span></span><span class="opt-ck"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button><button class="opt" type="button" data-v="operatie"><span class="opt-ic"><svg class="lic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="22" width="52" height="20" rx="10" transform="rotate(-35 32 32)"/><rect x="24" y="24" width="16" height="16" rx="3" transform="rotate(-35 32 32)"/><path class="z" d="M28 30h.1M34 34h.1M30 36h.1M36 28h.1"/></svg></span><span class="opt-t"><span data-t="">Ik ben kort geleden geopereerd</span></span><span class="opt-ck"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></button></div>
+        <label class="q-vrij"><span class="q-vrij-l">Wil je er iets over vertellen? <small>(hoeft niet)</small></span><textarea id="klachtenVrij" rows="3" maxlength="400" placeholder="Bijvoorbeeld: sinds maart een nieuwe knie, of pijn bij bukken"></textarea></label>
       </div>
       <div class="q-actions plak"><button class="btn btn-main q-go" type="button" data-page-target="Moment">Ga verder<svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></button><p class="q-nudge" hidden>Kies er eerst een, dan gaan we verder.</p></div>
     </div>
@@ -2631,7 +2646,7 @@ h1,h2,h3,h4{text-wrap:balance}
           <li><span class="ck"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span>Je startniveau bepalen</span></li>
           <li><span class="ck"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span>Je locatie erbij pakken</span></li>
         </ul>
-        <figure class="chk-quote"><p>"Ik ben nu 3 maanden actief bij ConnectFit en ik doe het programma fit in 30 minuten. Heel simpel, maar de EGYM helpt mij."</p><span>Marion Cairo, lid in Hoogeveen</span></figure>
+        <figure class="chk-quote"><div class="cq-top"><svg class="cq-g" aria-hidden="true" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.2l7.9 6.2C12.4 13.6 17.7 9.5 24 9.5z"></path><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.8c4.3-4 6.9-9.9 6.9-17.2z"></path><path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.2C1 16.4 0 20.1 0 24s1 7.6 2.7 10.8l7.8-6.2z"></path><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.8c-2.1 1.4-4.8 2.3-8.5 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.2C6.6 42.6 14.6 48 24 48z"></path></svg><div class="cq-stars" role="img" aria-label="5 van de 5 sterren op Google"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9L12 2.8Z"></path></svg></div></div><p>"Ik ben nu 3 maanden actief bij ConnectFit en ik doe het programma fit in 30 minuten. Heel simpel, maar de EGYM helpt mij."</p><span>Marion Cairo, lid in Hoogeveen, via Google</span></figure>
       </div>
     </div>
   </div></div></div>
@@ -2804,10 +2819,24 @@ function hoofd(s) { return s.replace(/^./, function (c) { return c.toUpperCase()
 function locatie() { return CFG.locaties[A.locatie] || CFG.locaties.onbekend; }
 function leesbaar() {
   return Object.keys(VRAAG_TITELS).map(function (q) {
-    var a = A[q]; if (a == null || (Array.isArray(a) && !a.length)) return VRAAG_TITELS[q] + ' -';
-    return VRAAG_TITELS[q] + ' ' + [].concat(a).map(function (w) { return optTekst(q, w); }).join(', ');
+    var a = A[q], t;
+    if (a == null || (Array.isArray(a) && !a.length)) t = VRAAG_TITELS[q] + ' -';
+    else t = VRAAG_TITELS[q] + ' ' + [].concat(a).map(function (w) { return optTekst(q, w); }).join(', ');
+    if (q === 'klachten' && A.klachten_toelichting) t += '\nToelichting klachten: ' + A.klachten_toelichting;
+    return t;
   }).join('\n');
 }
+
+/* klachtenvraag: vrij invoerveld */
+(function () {
+  var t = $('#klachtenVrij'); if (!t) return;
+  t.addEventListener('input', function () {
+    var v = t.value.trim();
+    if (v) A.klachten_toelichting = v; else delete A.klachten_toelichting;
+    var g = t.closest('section').querySelector('[data-q="klachten"]'); if (g) sync(g);
+    if (v) { var n = $('.q-nudge', t.closest('section')); if (n) n.hidden = true; }
+  });
+})();
 
 /* ============ Pagina's ============ */
 var PAGES = $$('section[data-page-name]');
@@ -2861,6 +2890,7 @@ function sync(g) {
     else o.setAttribute('aria-pressed', String(aan));
   });
   var sec = g.closest('section'), heeft = multi ? !!(a && a.length) : !!a;
+  if (q === 'klachten' && A.klachten_toelichting) heeft = true;
   var f = $('.qf-next', sec); if (f) f.disabled = !heeft;
 }
 
@@ -2890,7 +2920,7 @@ document.addEventListener('click', function (e) {
     if (b.dataset.doel) { var d = A.doel || []; if (d.indexOf(b.dataset.doel) === -1) d.push(b.dataset.doel); A.doel = d; }
     var sec = b.closest('section'), gq = $('[data-q][data-multi]', sec);
     if (gq && b.classList.contains('q-go')) {
-      if (!(A[gq.dataset.q] || []).length) { var n = $('.q-nudge', sec); if (n) n.hidden = false; return; }
+      if (!(A[gq.dataset.q] || []).length && !(gq.dataset.q === 'klachten' && A.klachten_toelichting)) { var n = $('.q-nudge', sec); if (n) n.hidden = false; return; }
       meetStap(gq.dataset.q);
     }
     if (S.verstuurd && b.dataset.pageTarget !== 'Landing') { S.verstuurd = false; A = {}; if (b.dataset.doel) A.doel = [b.dataset.doel]; S.start = 0; }
@@ -2940,6 +2970,8 @@ function punten() {
   var e = TEKST.ervaring[A.ervaring]; if (e) p.push(['Waar je begint', e[0], e[1]]);
   var m = TEKST.moment[A.moment]; if (m) p.push(['Wanneer je traint', m[0], m[1]]);
   var k = (A.klachten || []).filter(function (x) { return x !== 'nee'; });
+  var kt = A.klachten_toelichting;
+  if (!k.length && kt) p.push(['Waar we rekening mee houden', 'Wat je ons vertelde', 'Noem het bij je eerste training. Je Fit-Coach stelt de toestellen daarop in. Twijfel je, overleg dan eerst met je huisarts of fysiotherapeut.']);
   if (k.length) {
     var namen = k.map(function (x) { return { rug: 'je rug', knie_heup: 'je knie of heup', schouder_nek: 'je schouder of nek', operatie: 'een recente operatie' }[x] || x; });
     p.push(['Waar we rekening mee houden', hoofd(lijst(namen)), 'Noem het bij je eerste training. Je Fit-Coach stelt de toestellen daarop in. Twijfel je, overleg dan eerst met je huisarts of fysiotherapeut.']);
